@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "niveavisual",
+  "version": "${version}",
+  "name": "NIVEA VISUAL",
+  "description": "Premium Minecraft 1.21.11 visual customization, HUD, cosmetics, and performance client.",
+  "authors": ["Nivea Visual Studio"],
+  "license": "Proprietary",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.niveavisual.client.NiveaVisualClient"
+    ]
+  },
+  "mixins": [
+    "niveavisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
